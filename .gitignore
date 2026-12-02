@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+next-env.d.ts
+*.log
+/Gemini_Generated_Image_legf0vlegf0vlegf.jpg

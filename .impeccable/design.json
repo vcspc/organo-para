@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T14:44:42.891Z",
+  "title": "Sistema visual Organo Pará",
+  "extensions": {
+    "colorMeta": {
+      "forest": {
+        "role": "secondary",
+        "displayName": "Verde floresta",
+        "tonalRamp": [
+          "oklch(15% 0.065 137.3)",
+          "oklch(27% 0.065 137.3)",
+          "oklch(38% 0.065 137.3)",
+          "oklch(50% 0.065 137.3)",
+          "oklch(61% 0.065 137.3)",
+          "oklch(73% 0.065 137.3)",
+          "oklch(84% 0.065 137.3)",
+          "oklch(95% 0.065 137.3)"
+        ]
+      },
+      "forest-deep": {
+        "role": "secondary",
+        "displayName": "Verde floresta profundo",
+        "tonalRamp": [
+          "oklch(15% 0.057 139.4)",
+          "oklch(27% 0.057 139.4)",
+          "oklch(38% 0.057 139.4)",
+          "oklch(50% 0.057 139.4)",
+          "oklch(61% 0.057 139.4)",
+          "oklch(73% 0.057 139.4)",
+          "oklch(84% 0.057 139.4)",
+          "oklch(95% 0.057 139.4)"
+        ]
+      },
+      "orange": {
+        "role": "primary",
+        "displayName": "Laranja vivo",
+        "tonalRamp": [
+          "oklch(15% 0.176 59.7)",
+          "oklch(27% 0.176 59.7)",
+          "oklch(38% 0.176 59.7)",
+          "oklch(50% 0.176 59.7)",
+          "oklch(61% 0.176 59.7)",
+          "oklch(73% 0.176 59.7)",
+          "oklch(84% 0.176 59.7)",
+          "oklch(95% 0.176 59.7)"
+        ]
+      },
+      "orange-hover": {
+        "role": "primary",
+        "displayName": "Laranja claro",
+        "tonalRamp": [
+          "oklch(15% 0.156 70.3)",
+          "oklch(27% 0.156 70.3)",
+          "oklch(38% 0.156 70.3)",
+          "oklch(50% 0.156 70.3)",
+          "oklch(61% 0.156 70.3)",
+          "oklch(73% 0.156 70.3)",
+          "oklch(84% 0.156 70.3)",
+          "oklch(95% 0.156 70.3)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Verde tinta",
+        "tonalRamp": [
+          "oklch(15% 0.059 138.0)",
+          "oklch(27% 0.059 138.0)",
+          "oklch(38% 0.059 138.0)",
+          "oklch(50% 0.059 138.0)",
+          "oklch(61% 0.059 138.0)",
+          "oklch(73% 0.059 138.0)",
+          "oklch(84% 0.059 138.0)",
+          "oklch(95% 0.059 138.0)"
+        ]
+      },
+      "button-ink": {
+        "role": "neutral",
+        "displayName": "Marrom escuro",
+        "tonalRamp": [
+          "oklch(15% 0.048 75.5)",
+          "oklch(27% 0.048 75.5)",
+          "oklch(38% 0.048 75.5)",
+          "oklch(50% 0.048 75.5)",
+          "oklch(61% 0.048 75.5)",
+          "oklch(73% 0.048 75.5)",
+          "oklch(84% 0.048 75.5)",
+          "oklch(95% 0.048 75.5)"
+        ]
+      },
+      "body-ink": {
+        "role": "neutral",
+        "displayName": "Quase preto",
+        "tonalRamp": [
+          "oklch(15% 0.010 125.0)",
+          "oklch(27% 0.010 125.0)",
+          "oklch(38% 0.010 125.0)",
+          "oklch(50% 0.010 125.0)",
+          "oklch(61% 0.010 125.0)",
+          "oklch(73% 0.010 125.0)",
+          "oklch(84% 0.010 125.0)",
+          "oklch(95% 0.010 125.0)"
+        ]
+      },
+      "field-ink": {
+        "role": "neutral",
+        "displayName": "Verde carvão",
+        "tonalRamp": [
+          "oklch(15% 0.025 130.9)",
+          "oklch(27% 0.025 130.9)",
+          "oklch(38% 0.025 130.9)",
+          "oklch(50% 0.025 130.9)",
+          "oklch(61% 0.025 130.9)",
+          "oklch(73% 0.025 130.9)",
+          "oklch(84% 0.025 130.9)",
+          "oklch(95% 0.025 130.9)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papel claro",
+        "tonalRamp": [
+          "oklch(15% 0.003 106.4)",
+          "oklch(27% 0.003 106.4)",
+          "oklch(38% 0.003 106.4)",
+          "oklch(50% 0.003 106.4)",
+          "oklch(61% 0.003 106.4)",
+          "oklch(73% 0.003 106.4)",
+          "oklch(84% 0.003 106.4)",
+          "oklch(95% 0.003 106.4)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Branco",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "footer": {
+        "role": "secondary",
+        "displayName": "Verde do rodapé",
+        "tonalRamp": [
+          "oklch(15% 0.055 142.3)",
+          "oklch(27% 0.055 142.3)",
+          "oklch(38% 0.055 142.3)",
+          "oklch(50% 0.055 142.3)",
+          "oklch(61% 0.055 142.3)",
+          "oklch(73% 0.055 142.3)",
+          "oklch(84% 0.055 142.3)",
+          "oklch(95% 0.055 142.3)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Abertura",
+        "purpose": "Título principal sobre a floresta."
+      },
+      "headline": {
+        "displayName": "Seção",
+        "purpose": "Títulos que abrem as faixas de conteúdo."
+      },
+      "title": {
+        "displayName": "Cartão",
+        "purpose": "Títulos de soluções e princípios."
+      },
+      "body": {
+        "displayName": "Corpo",
+        "purpose": "Texto das descrições e do rodapé."
+      },
+      "button": {
+        "displayName": "Chamada",
+        "purpose": "Rótulos das ações principais."
+      },
+      "navigation": {
+        "displayName": "Navegação",
+        "purpose": "Links do cabeçalho em telas amplas."
+      },
+      "button-header": {
+        "displayName": "Chamada de cabeçalho",
+        "purpose": "Rótulo do botão compacto de cotação."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0 5px 20px #17211019",
+        "purpose": "Elevação discreta dos cartões brancos."
+      },
+      {
+        "name": "article-hover",
+        "value": "0 8px 25px #17211032",
+        "purpose": "Realce ao passar o ponteiro sobre um artigo."
+      },
+      {
+        "name": "button-hover",
+        "value": "0 4px 16px #0b180942",
+        "purpose": "Realce ao passar o ponteiro sobre uma ação."
+      },
+      {
+        "name": "mobile-menu",
+        "value": "0 6px 22px #0b160959",
+        "purpose": "Elevação do menu recolhido quando aberto."
+      },
+      {
+        "name": "dialog",
+        "value": "0 12px 45px #07110570",
+        "purpose": "Elevação do diálogo sobre a página escurecida."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button-hover",
+        "value": "background-color .2s, box-shadow .2s",
+        "purpose": "Clareamento do fundo e entrada da sombra da ação."
+      },
+      {
+        "name": "article-hover",
+        "value": "box-shadow .25s",
+        "purpose": "Entrada da sombra dos cartões interativos."
+      },
+      {
+        "name": "preview-hover",
+        "value": "background-color .25s, transform .35s cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Escurecimento e ampliação do controle circular."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "menu-recolhido",
+        "value": "980px"
+      },
+      {
+        "name": "abertura-em-coluna",
+        "value": "760px"
+      },
+      {
+        "name": "cartoes-em-coluna",
+        "value": "600px"
+      },
+      {
+        "name": "acoes-em-largura-total",
+        "value": "460px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botão principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ação laranja para contato e cotação.",
+      "html": "<a class=\"ds-button\" href=\"#cotacao\">Solicite uma Cotação</a>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .67em .95em; border: 0; border-radius: .78em; background: var(--orange, #ff900b); color: #312005; font: 780 clamp(.9375rem, 1.35vw, 1.125rem) / 1.18 'Montserrat Variable', Montserrat, sans-serif; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .2s, box-shadow .2s; } .ds-button:hover { background: var(--orange-hover, #ffac38); box-shadow: 0 4px 16px #0b180942; } .ds-button:focus-visible { outline: 3px solid #df7200; outline-offset: 5px; } @media (prefers-reduced-motion: reduce) { .ds-button { transition: none; } }"
+    },
+    {
+      "name": "Botão de cabeçalho",
+      "kind": "button",
+      "refersTo": "button-header",
+      "description": "Versão compacta da ação de cotação no menu amplo.",
+      "html": "<a class=\"ds-header-button\" href=\"#cotacao\">Solicite uma Cotação</a>",
+      "css": ".ds-header-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .67em .95em; border: 0; border-radius: .78em; background: var(--orange, #ff900b); color: #312005; font: 780 clamp(.9375rem, 1.35vw, 1.125rem) / 1.18 'Montserrat Variable', Montserrat, sans-serif; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .2s, box-shadow .2s; } .ds-header-button:hover { background: var(--orange-hover, #ffac38); box-shadow: 0 4px 16px #0b180942; } .ds-header-button { min-height: 42px; font-size: clamp(.8125rem, 1.14vw, 1rem); font-weight: 740; white-space: nowrap; } .ds-header-button:focus-visible { outline: 3px solid #df7200; outline-offset: 5px; } @media (prefers-reduced-motion: reduce) { .ds-header-button { transition: none; } }"
+    },
+    {
+      "name": "Campo de texto",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Campo de nome do formulário de cotação.",
+      "html": "<div class=\"ds-form-example\"><input class=\"ds-input\" name=\"nome\" autocomplete=\"name\" aria-label=\"Nome\" placeholder=\"Nome\" required></div>",
+      "css": ".ds-form-example { padding: clamp(1rem, 1.8vw, 1.6rem); background: #142709cb; border: 1px solid #e4e8c9bc; border-radius: var(--radius, 17px); } .ds-input { box-sizing: border-box; width: 100%; min-height: 44px; padding: .65em .9em; border: 1px solid #81a1675e; border-radius: 10px; background: #fff; color: #262d20; font: 500 1rem / 1.45 'Montserrat Variable', Montserrat, sans-serif; } .ds-input::placeholder { color: #535c4e; } .ds-input:focus-visible { outline: 3px solid #ffc66a; outline-offset: 5px; }"
+    },
+    {
+      "name": "Seletor de orçamento",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Seletor de produto com seta escura sobre fundo branco.",
+      "html": "<div class=\"ds-select-wrap\"><select class=\"ds-select\" aria-label=\"Produto de interesse\"><option>Orçamento</option><option>Organo+ Plus</option><option>Organo Mineral</option><option>Substrato</option></select><svg aria-hidden=\"true\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 9 6 6 6-6\"/></svg></div>",
+      "css": ".ds-select { box-sizing: border-box; width: 100%; min-height: 44px; padding: .65em .9em; border: 1px solid #81a1675e; border-radius: 10px; background: #fff; color: #262d20; font: 500 1rem / 1.45 'Montserrat Variable', Montserrat, sans-serif; } .ds-select-wrap { position: relative; } .ds-select { appearance: none; padding-right: 2.3em; cursor: pointer; } .ds-select-wrap svg { position: absolute; top: 50%; right: .7em; transform: translateY(-50%); color: var(--ink, #182e10); pointer-events: none; } .ds-select:focus-visible { outline: 3px solid #df7200; outline-offset: 5px; }"
+    },
+    {
+      "name": "Menu principal",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Links claros com sublinhado ao passar o ponteiro.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Menu principal\"><a href=\"#sobre\">Sobre nós</a><a href=\"#solucoes\">O que fazemos</a><a href=\"#blog\">Blog</a></nav>",
+      "css": ".ds-nav { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(.75rem, 2.4vw, 2.5rem); padding: 1rem; background: var(--forest, #142c09); color: var(--paper, #fcfcfa); font: 740 clamp(.8125rem, 1.14vw, 1rem) / 1.45 'Montserrat Variable', Montserrat, sans-serif; } .ds-nav a { color: inherit; text-decoration: none; white-space: nowrap; } .ds-nav a:hover { text-decoration: underline; text-underline-offset: .23em; } .ds-nav a:focus-visible { outline: 3px solid #ffc66a; outline-offset: 5px; }"
+    },
+    {
+      "name": "Cartão de produto",
+      "kind": "card",
+      "refersTo": "photo-card",
+      "description": "Imagem de ponta a ponta sobre título, descrição e traço laranja.",
+      "html": "<article class=\"ds-product\"><img src=\"/media/organo-plus.webp\" alt=\"Composto orgânico escuro\"><div class=\"ds-card-copy\"><h3>Organo+ Plus</h3><p>Matéria orgânica e nutrientes para o solo.</p><span class=\"ds-card-line\" aria-hidden=\"true\"></span></div></article>",
+      "css": ".ds-product { display: flex; flex-direction: column; width: 100%; overflow: hidden; background: #fff; color: var(--ink, #182e10); border-radius: var(--radius, 17px); box-shadow: 0 5px 20px #17211019; font: 500 1rem / 1.45 'Montserrat Variable', Montserrat, sans-serif; } .ds-product img { display: block; width: 100%; aspect-ratio: 1.68; object-fit: cover; } .ds-product p { margin: .55em 0 0; color: #171914; } .ds-card-copy { display: flex; flex-direction: column; align-items: flex-start; padding: .68em 1.3em 1.05em; } .ds-card-line { width: 4.25em; height: .33em; margin-top: .75em; border-radius: 1em; background: var(--orange, #ff900b); } .ds-product h3 { margin: 0; font-size: clamp(1.2rem, 2.15vw, 1.6rem); font-weight: 780; line-height: 1.2; letter-spacing: -.028em; }"
+    },
+    {
+      "name": "Cartão de artigo",
+      "kind": "card",
+      "refersTo": "photo-card",
+      "description": "Cartão interativo com sombra reforçada e título sublinhado ao passar o ponteiro.",
+      "html": "<button class=\"ds-article\" type=\"button\"><img src=\"/media/compostagem.webp\" alt=\"Fileiras de hortaliças em uma lavoura\"><span class=\"ds-card-copy\"><span class=\"ds-article-title\">Como a compostagem transforma resíduos</span><span>Entenda como a matéria orgânica retorna ao solo.</span><span class=\"ds-card-line\" aria-hidden=\"true\"></span></span></button>",
+      "css": ".ds-article { display: flex; flex-direction: column; width: 100%; overflow: hidden; background: #fff; color: var(--ink, #182e10); border-radius: var(--radius, 17px); box-shadow: 0 5px 20px #17211019; font: 500 1rem / 1.45 'Montserrat Variable', Montserrat, sans-serif; } .ds-article img { display: block; width: 100%; aspect-ratio: 1.68; object-fit: cover; } .ds-article p { margin: .55em 0 0; color: #171914; } .ds-card-copy { display: flex; flex-direction: column; align-items: flex-start; padding: .68em 1.3em 1.05em; } .ds-card-line { width: 4.25em; height: .33em; margin-top: .75em; border-radius: 1em; background: var(--orange, #ff900b); } .ds-article { border: 0; padding: 0; text-align: left; cursor: pointer; transition: box-shadow .25s; } .ds-article img { aspect-ratio: 1.6; } .ds-article .ds-card-copy { padding: .85em .85em 1.3em; } .ds-article-title { font-size: clamp(1.125rem, 1.75vw, 1.375rem); font-weight: 780; line-height: 1.2; letter-spacing: -.025em; margin-bottom: .38em; } .ds-article:hover { box-shadow: 0 8px 25px #17211032; } .ds-article:hover .ds-article-title { text-decoration: underline; text-underline-offset: .12em; } .ds-article:focus-visible { outline: 3px solid #df7200; outline-offset: 5px; } @media (prefers-reduced-motion: reduce) { .ds-article { transition: none; } }"
+    },
+    {
+      "name": "Vídeo de abertura",
+      "kind": "custom",
+      "refersTo": "facility-preview",
+      "description": "Player do Google Drive incorporado ao destaque.",
+      "html": "<iframe class=\"ds-facility\" src=\"https://drive.google.com/file/d/180i5pnHCW7HG63pmx-DqisuyBCOIaVk6/preview\" title=\"Vídeo da Organo Pará no Google Drive\" allowfullscreen></iframe>",
+      "css": ".ds-facility { display: block; width: 100%; min-height: 300px; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius, 17px); background: var(--forest-deep, #10260a); } .ds-facility:focus-visible { outline: 3px solid #ffc66a; outline-offset: 5px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Solo rico. Natureza viva.",
+    "overview": "A paisagem amazônica dá escala à página. As fotografias aproximam a operação, o solo e o cultivo, enquanto as faixas claras abrem espaço para a leitura. A marca aparece em branco sobre o fundo verde na abertura e no rodapé.",
+    "keyCharacteristics": [
+      "Fotografia de floresta na abertura e no contato.",
+      "Alternância de verde profundo e papel claro.",
+      "Chamadas laranja e cartões com imagens de ponta a ponta."
+    ],
+    "rules": [],
+    "dos": [
+      "Do usar a sobreposição verde para preservar a leitura do texto claro sobre a floresta.",
+      "Do reservar o laranja para chamadas de ação e os traços de destaque nos cartões."
+    ],
+    "donts": []
+  }
+}
