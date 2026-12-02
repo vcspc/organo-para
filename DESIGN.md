@@ -16,19 +16,19 @@ colors:
 typography:
   display:
     fontFamily: "Montserrat Variable, Montserrat, sans-serif"
-    fontSize: "clamp(2.25rem, 4.25vw, 3.25rem)"
+    fontSize: "clamp(2rem, 3.65vw, 2.75rem)"
     fontWeight: 780
-    lineHeight: 1.08
-    letterSpacing: "-.037em"
+    lineHeight: 1.12
+    letterSpacing: "-.035em"
   headline:
     fontFamily: "Montserrat Variable, Montserrat, sans-serif"
-    fontSize: "clamp(1.75rem, 3.6vw, 2.75rem)"
+    fontSize: "clamp(1.5rem, 3.05vw, 2.25rem)"
     fontWeight: 780
     lineHeight: 1.12
     letterSpacing: "-.033em"
   title:
     fontFamily: "Montserrat Variable, Montserrat, sans-serif"
-    fontSize: "clamp(1.2rem, 2.15vw, 1.6rem)"
+    fontSize: "clamp(1.125rem, 1.86vw, 1.375rem)"
     fontWeight: 780
     lineHeight: 1.2
     letterSpacing: "-.028em"
@@ -39,7 +39,7 @@ typography:
     lineHeight: 1.45
   button:
     fontFamily: "Montserrat Variable, Montserrat, sans-serif"
-    fontSize: "clamp(.9375rem, 1.35vw, 1.125rem)"
+    fontSize: "clamp(.875rem, 1.3vw, 1rem)"
     fontWeight: 780
     lineHeight: 1.18
   button-header:
@@ -52,25 +52,25 @@ typography:
     fontSize: "clamp(.8125rem, 1.14vw, 1rem)"
     fontWeight: 740
   display-mobile:
-    fontSize: "clamp(2rem, 6.4vw, 2.5rem)"
+    fontSize: "clamp(1.75rem, 5.65vw, 2.125rem)"
     fontWeight: 780
-    lineHeight: 1.08
+    lineHeight: 1.12
   hero-intro:
-    fontSize: "clamp(1rem, 1.7vw, 1.25rem)"
-    lineHeight: 1.45
+    fontSize: "clamp(1rem, 1.5vw, 1.125rem)"
+    lineHeight: 1.5
   section-intro:
-    fontSize: "clamp(1rem, 1.6vw, 1.2rem)"
-    lineHeight: 1.45
+    fontSize: "clamp(1rem, 1.45vw, 1.125rem)"
+    lineHeight: 1.5
   solution-tagline:
-    fontSize: "clamp(1.25rem, 2.35vw, 1.8rem)"
+    fontSize: "clamp(1.125rem, 2.05vw, 1.5rem)"
     fontWeight: 700
     lineHeight: 1.2
   metric:
-    fontSize: "clamp(1.25rem, 2.5vw, 2rem)"
+    fontSize: "clamp(1.1875rem, 2.2vw, 1.75rem)"
     fontWeight: 790
     lineHeight: 1.1
   article-title:
-    fontSize: "clamp(1.125rem, 1.75vw, 1.375rem)"
+    fontSize: "clamp(1.0625rem, 1.65vw, 1.25rem)"
     fontWeight: 780
     lineHeight: 1.2
 rounded:

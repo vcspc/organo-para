@@ -52,7 +52,7 @@ export default function Home() {
         </header>
         <section className="container hero-content" id="conteudo" aria-labelledby="hero-title" tabIndex={-1}>
           <div className="hero-copy">
-            <h1 id="hero-title">A força da<br /> Amazônia.<br className="sentence-break" /> O futuro da<br /> sua terra.</h1>
+            <h1 id="hero-title">A força da Amazônia.<br /> O futuro da sua&nbsp;terra.</h1>
             <p>Transformamos resíduos agroindustriais em fertilizante orgânico para regenerar o solo amazônico.</p>
           </div>
           <iframe
@@ -61,10 +61,7 @@ export default function Home() {
             title="Vídeo da Organo Pará no Google Drive"
             allowFullScreen
           />
-          <div className="hero-actions">
-            <a className="button" href="#contato">Fale com nosso time</a>
-            <a className="button" href="#cotacao">Solicite uma Cotação</a>
-          </div>
+          <a className="button hero-action" href="#contato">Fale com nosso time</a>
         </section>
         <div className="container results">
           <h2>Resultados 2022–2023</h2>

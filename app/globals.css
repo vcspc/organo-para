@@ -7,7 +7,7 @@
   --orange-hover: #ffac38;
   --radius: 17px;
   --gutter: 5%;
-  --display: clamp(1.75rem, 3.6vw, 2.75rem);
+  --display: clamp(1.5rem, 3.05vw, 2.25rem);
   --nav-font: clamp(.8125rem, 1.14vw, 1rem);
 }
 
@@ -33,7 +33,7 @@ button { cursor: pointer; }
 h1, h2, h3, p, dl, dd { margin: 0; }
 h1, h2, h3 { font-weight: 780; }
 h2 { font-size: var(--display); line-height: 1.12; letter-spacing: -.033em; }
-h3 { font-size: clamp(1.2rem, 2.15vw, 1.6rem); line-height: 1.2; letter-spacing: -.028em; }
+h3 { font-size: clamp(1.125rem, 1.86vw, 1.375rem); line-height: 1.2; letter-spacing: -.028em; }
 [id] { scroll-margin-top: 1.25rem; }
 .sr-only, .skip-link:not(:focus) { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip-link:focus { position: fixed; z-index: 9; top: 1rem; left: 1rem; padding: .8rem 1rem; background: var(--paper); border-radius: 8px; }
@@ -55,7 +55,7 @@ h3 { font-size: clamp(1.2rem, 2.15vw, 1.6rem); line-height: 1.2; letter-spacing:
 }
 .with-leaves .container { z-index: 1; }
 .center { text-align: center; }
-.section-intro { margin-top: .58em; font-size: clamp(1rem, 1.6vw, 1.2rem); line-height: 1.45; }
+.section-intro { margin-top: .58em; font-size: clamp(1rem, 1.45vw, 1.125rem); line-height: 1.5; }
 #sobre .section-intro { max-width: 72ch; }
 .section-heading { margin-bottom: clamp(1.65rem, 3vw, 2.75rem); }
 .curved { overflow: clip; }
@@ -97,7 +97,7 @@ h3 { font-size: clamp(1.2rem, 2.15vw, 1.6rem); line-height: 1.2; letter-spacing:
   background: var(--orange);
   color: #312005;
   font-weight: 780;
-  font-size: clamp(.9375rem, 1.35vw, 1.125rem);
+  font-size: clamp(.875rem, 1.3vw, 1rem);
   line-height: 1.18;
   text-align: center;
   transition: background-color .2s, box-shadow .2s;
@@ -114,8 +114,8 @@ h3 { font-size: clamp(1.2rem, 2.15vw, 1.6rem); line-height: 1.2; letter-spacing:
   padding-top: clamp(1.6rem, 3.25vw, 3.25rem);
 }
 .hero-copy { grid-area: copy; }
-.hero-copy h1 { font-size: clamp(2.25rem, 4.25vw, 3.25rem); line-height: 1.08; letter-spacing: -.037em; }
-.hero-copy p { margin-top: .7em; max-width: 35ch; font-size: clamp(1rem, 1.7vw, 1.25rem); line-height: 1.45; }
+.hero-copy h1 { font-size: clamp(2rem, 3.65vw, 2.75rem); line-height: 1.12; letter-spacing: -.035em; text-wrap: balance; }
+.hero-copy p { margin-top: .75em; max-width: 38ch; font-size: clamp(1rem, 1.5vw, 1.125rem); line-height: 1.5; }
 .facility {
   display: block;
   grid-area: facility;
@@ -127,12 +127,12 @@ h3 { font-size: clamp(1.2rem, 2.15vw, 1.6rem); line-height: 1.2; letter-spacing:
   border: 0;
   border-radius: var(--radius);
 }
-.hero-actions { grid-area: actions; display: flex; flex-wrap: wrap; gap: clamp(.65rem, 1.8vw, 1.5rem); }
+.hero-action { grid-area: actions; justify-self: start; }
 .results { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: clamp(1rem, 3.1vw, 2.8rem); padding-top: clamp(2.7rem, 6.8vw, 6.4rem); padding-bottom: clamp(1.8rem, 3.2vw, 3rem); }
 .results h2, .results dt { font-size: clamp(.8125rem, 1.2vw, .9375rem); line-height: 1.3; font-weight: 560; letter-spacing: 0; }
 .results dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .results dl div { display: flex; flex-direction: column-reverse; gap: .24em; border-left: 1px solid #dce6ccbb; padding-left: clamp(.7rem, 3.4vw, 3rem); }
-.results dd { font-size: clamp(1.25rem, 2.5vw, 2rem); line-height: 1.1; font-weight: 790; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
+.results dd { font-size: clamp(1.1875rem, 2.2vw, 1.75rem); line-height: 1.1; font-weight: 790; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
 
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.05rem, 2.4vw, 2rem); }
 .principles { margin-top: clamp(1.65rem, 3.25vw, 3rem); }
@@ -141,7 +141,7 @@ h3 { font-size: clamp(1.2rem, 2.15vw, 1.6rem); line-height: 1.2; letter-spacing:
 .principles svg { width: clamp(2.3rem, 4.8vw, 4.3rem); height: auto; margin-bottom: .65em; }
 .principles p, .card-copy p { margin-top: .55em; }
 #solucoes, .social { background-image: radial-gradient(ellipse at 38% 50%, #23430f 0%, #142d09 65%, #11270a 100%); }
-.solutions-line { margin: .55em 0 .85em; font-size: clamp(1.25rem, 2.35vw, 1.8rem); font-weight: 700; line-height: 1.2; letter-spacing: -.025em; }
+.solutions-line { margin: .55em 0 .85em; font-size: clamp(1.125rem, 2.05vw, 1.5rem); font-weight: 700; line-height: 1.2; letter-spacing: -.025em; }
 .product-cards { gap: clamp(.8rem, 1.7vw, 1.6rem); }
 .photo-card { overflow: hidden; height: 100%; }
 .card-photo { width: 100%; height: auto; aspect-ratio: 1.68; object-fit: cover; }
@@ -158,7 +158,7 @@ h3 { font-size: clamp(1.2rem, 2.15vw, 1.6rem); line-height: 1.2; letter-spacing:
 .article-trigger:hover .article-title { text-decoration: underline; text-underline-offset: .12em; }
 .article-trigger .card-photo { aspect-ratio: 1.6; }
 .article-trigger .card-copy { padding: .85em .85em 1.3em; min-height: 9.6em; }
-.article-title { font-size: clamp(1.125rem, 1.75vw, 1.375rem); font-weight: 780; line-height: 1.2; letter-spacing: -.025em; margin-bottom: .38em; }
+.article-title { font-size: clamp(1.0625rem, 1.65vw, 1.25rem); font-weight: 780; line-height: 1.2; letter-spacing: -.025em; margin-bottom: .38em; }
 
 .social { padding-bottom: clamp(1rem, 1.2vw, 1.5rem); }
 .social-heading { position: relative; }
@@ -253,8 +253,7 @@ dialog::backdrop { background: #0c1d0ad6; }
 
 @media (max-width: 760px) {
   .hero-content { grid-template-columns: 1fr; grid-template-areas: 'copy' 'facility' 'actions'; }
-  .hero-copy h1 { font-size: clamp(2rem, 6.4vw, 2.5rem); max-width: 21ch; }
-  .hero-copy h1 br:not(.sentence-break) { display: none; }
+  .hero-copy h1 { font-size: clamp(1.75rem, 5.65vw, 2.125rem); }
   .hero-copy p { max-width: 32ch; }
   .facility { margin-top: 0; }
   .results { grid-template-columns: 1fr; gap: .85rem; }
@@ -279,8 +278,7 @@ dialog::backdrop { background: #0c1d0ad6; }
 }
 
 @media (max-width: 460px) {
-  .hero-actions { display: grid; grid-template-columns: 1fr; }
-  .hero-actions .button, .contact-grid > div > .button { width: 100%; }
+  .hero-action, .contact-grid > div > .button { width: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) {
